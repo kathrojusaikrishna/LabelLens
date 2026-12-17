@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-mist: #edf1ec;
+  --color-ink: #10241b;
+  --color-leaf: #2f7d4f;
+  --color-amber: #d99a00;
+  --color-flag: #c23b2e;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+}
+body { @apply bg-mist text-ink font-sans antialiased; }
+:focus-visible { outline: 3px solid var(--color-leaf); outline-offset: 2px; }
